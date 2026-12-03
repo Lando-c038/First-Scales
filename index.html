@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 
@@ -55,7 +54,7 @@
         /* Hero section */
         .hero {
             background-image: linear-gradient(rgba(0, 0, 0, 0.35), rgba(0, 0, 0, 0.35)),
-                              url("images/hero-home.jpg");
+                              url("images/Orange_gecko.png");
             background-size: cover;
             background-position: center;
             min-height: 500px;
@@ -95,6 +94,283 @@
             background-color: #6B4A2F;
         }
 
+        /* Welcome section */
+        .welcome {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 60px 30px;
+            text-align: center;
+        }
+
+        .welcome h2 {
+            font-family: Georgia, serif;
+            color: #2F5D3A;
+            font-size: 36px;
+            margin-bottom: 20px;
+        }
+
+        .welcome p {
+            font-size: 18px;
+            line-height: 1.7;
+            margin-bottom: 15px;
+        }
+
+
+        /* Reptile categories */
+        .categories {
+            background-color: #E8E0D1;
+            padding: 60px 40px;
+            text-align: center;
+        }
+
+        .categories h2 {
+            font-family: Georgia, serif;
+            font-size: 36px;
+            color: #2F5D3A;
+            margin-bottom: 40px;
+        }
+
+        .category-container {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .category-card {
+            background-color: #F5F0E6;
+            border-radius: 10px;
+            overflow: hidden;
+            flex: 1;
+            max-width: 350px;
+            padding-bottom: 25px;
+        }
+
+        .category-card img {
+            width: 100%;
+            height: 230px;
+            object-fit: cover;
+        }
+
+        .category-card h3 {
+            font-family: Georgia, serif;
+            color: #2F5D3A;
+            font-size: 25px;
+            margin: 20px 10px 10px;
+        }
+
+        .category-card p {
+            line-height: 1.6;
+            padding: 0 20px;
+        }
+
+        .category-card a {
+            display: inline-block;
+            background-color: #2F5D3A;
+            color: white;
+            text-decoration: none;
+            padding: 12px 20px;
+            border-radius: 5px;
+            margin-top: 10px;
+        }
+
+        .category-card a:hover {
+            background-color: #6B4A2F;
+        }
+
+
+        /* Suitability section */
+        .suitability {
+            background-color: #2F5D3A;
+            color: #F5F0E6;
+            padding: 60px 40px;
+            text-align: center;
+        }
+
+        .suitability h2 {
+            font-family: Georgia, serif;
+            font-size: 36px;
+            margin-bottom: 20px;
+        }
+
+        .suitability > p {
+            max-width: 800px;
+            margin: 0 auto 40px;
+            line-height: 1.7;
+            font-size: 18px;
+        }
+
+        .rating-container {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            max-width: 1100px;
+            margin: 0 auto;
+        }
+
+        .rating {
+            background-color: #F5F0E6;
+            color: #2F3A2F;
+            padding: 25px;
+            border-radius: 10px;
+            flex: 1;
+        }
+
+        .rating h3 {
+            font-family: Georgia, serif;
+            color: #2F5D3A;
+            font-size: 24px;
+        }
+
+        .rating p {
+            line-height: 1.6;
+        }
+
+        .rating span {
+            display: inline-block;
+            color: #D97B29;
+            font-weight: bold;
+            margin-top: 10px;
+        }
+
+
+        /* Before You Bring One Home */
+        .before-you-buy {
+            padding: 60px 40px;
+            background-color: #F5F0E6;
+            text-align: center;
+        }
+
+        .before-you-buy h2 {
+            font-family: Georgia, serif;
+            font-size: 36px;
+            color: #2F5D3A;
+            margin-bottom: 15px;
+        }
+
+        .section-intro {
+            font-size: 18px;
+            line-height: 1.6;
+            max-width: 750px;
+            margin: 0 auto 40px;
+        }
+
+        .tips-container {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 25px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .tip {
+            background-color: #E8E0D1;
+            padding: 25px;
+            border-radius: 10px;
+            text-align: left;
+        }
+
+        .tip h3 {
+            font-family: Georgia, serif;
+            color: #2F5D3A;
+            font-size: 21px;
+        }
+
+        .tip p {
+            line-height: 1.6;
+        }
+
+
+        /* About Me Section */
+        .about-me {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 50px;
+            padding: 70px 40px;
+            background-color: #E8E0D1;
+        }
+
+        .about-image {
+            flex: 1;
+            max-width: 450px;
+        }
+
+        .about-image img {
+            width: 100%;
+            height: 400px;
+            object-fit: cover;
+            border-radius: 10px;
+        }
+
+        .about-content {
+            flex: 1;
+            max-width: 550px;
+        }
+
+        .about-content h2 {
+            font-family: Georgia, serif;
+            font-size: 36px;
+            color: #2F5D3A;
+            margin-bottom: 20px;
+        }
+
+        .about-content p {
+            font-size: 17px;
+            line-height: 1.8;
+            margin-bottom: 15px;
+        }
+        
+
+        /* Footer */
+        .site-footer {
+            background-color: #2F5D3A;
+            color: #F5F0E6;
+            padding: 40px 20px;
+            text-align: center;
+        }
+
+        .footer-content h2 {
+            font-family: Georgia, serif;
+            font-size: 30px;
+            margin-bottom: 10px;
+        }
+
+        .footer-content p {
+            line-height: 1.6;
+        }
+
+        .footer-nav {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            margin: 25px 0;
+        }
+
+        .footer-nav a {
+            color: #F5F0E6;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .footer-nav a:hover {
+            color: #D97B29;
+        }
+
+        .copyright {
+            margin-top: 30px;
+        }
+
+        .disclaimer {
+            font-size: 13px;
+            max-width: 700px;
+            margin: 10px auto 0;
+        }
+
+
+
+
     </style>
 </head>
 
@@ -117,6 +393,9 @@
     
 <main>
 
+<main>
+
+    <!-- Hero Section -->
     <section class="hero">
         <div class="hero-content">
             <h1>Where do I start?</h1>
@@ -125,13 +404,231 @@
         </div>
     </section>
 
+    <!-- Welcome Section -->
+    <section class="welcome">
+        <h2>Welcome to First Scales!</h2>
+
+        <p>
+            Thinking about getting a reptile but not sure where to start?
+            You're in the right place! First Scales provides simple,
+            beginner-friendly care guides to help you understand what
+            different reptiles need to live healthy and happy lives.
+        </p>
+
+        <p>
+            Explore our guides to learn about habitats, heating,
+            lighting, feeding, temperament, and more before bringing
+            your new pet home.
+        </p>
+    </section>
+
+    <!-- Reptile Categories -->
+    <section class="categories" id="categories">
+        <h2>Explore Reptiles</h2>
+
+        <div class="category-container">
+
+            <div class="category-card">
+                <img src="images/ball_python.png" alt="Ball python coiled on a branch">
+                <h3>Snakes</h3>
+                <p>
+                    Snakes can be quiet, clean, and relatively easy to care
+                    for once you establish a routine. Learn about ball
+                    pythons, corn snakes, and California kingsnakes.
+                </p>
+                <a href="snakes.html">See Snakes</a>
+            </div>
+
+            <div class="category-card">
+                <img src="images/leopard_gecko.png" alt="Yellow and black spotted leopard gecko on sand">
+                <h3>Lizards</h3>
+                <p>
+                    From the easygoing leopard gecko to the colorful
+                    veiled chameleon, lizards come in many shapes,
+                    sizes, and personalities.
+                </p>
+                <a href="lizards.html">See Lizards</a>
+            </div>
+
+            <div class="category-card">
+                <img src="images/RedEaredSlider.png" alt="Red-eared slider basking on a log">
+                <h3>Turtles & Tortoises</h3>
+                <p>
+                    Turtles and tortoises can live for decades.
+                    Discover what it takes to care for red-eared
+                    sliders, Russian tortoises, and musk turtles.
+                </p>
+                <a href="turtles.html">See Turtles & Tortoises</a>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Suitability Section -->
+    <section class="suitability">
+        <h2>Is This Pet Right for You?</h2>
+
+        <p>
+            Every reptile has different needs. Before choosing a pet,
+            think about how much time, money, and space you can provide.
+            Our care guides use three ratings to help you understand
+            what to expect.
+        </p>
+
+        <div class="rating-container">
+
+            <div class="rating">
+                <h3>Difficulty</h3>
+                <p>How challenging is this reptile to care for?</p>
+                <span>Low / Medium / High</span>
+            </div>
+
+            <div class="rating">
+                <h3>Cost</h3>
+                <p>How expensive are the enclosure, equipment, and food?</p>
+                <span>Low / Medium / High</span>
+            </div>
+
+            <div class="rating">
+                <h3>Space</h3>
+                <p>How much room will this reptile need?</p>
+                <span>Low / Medium / High</span>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Before You Bring One Home -->
+    <section class="before-you-buy">
+        <h2>Before You Bring One Home</h2>
+
+        <p class="section-intro">
+            Owning a reptile is a big responsibility. Here are six
+            things to do before bringing your new pet home.
+        </p>
+
+        <div class="tips-container">
+
+            <div class="tip">
+                <h3>1. Set Up the Enclosure Early</h3>
+                <p>
+                    Get your enclosure ready before bringing your reptile home.
+                    Make sure temperatures and humidity levels are stable.
+                </p>
+            </div>
+
+            <div class="tip">
+                <h3>2. Find a Trusted Breeder</h3>
+                <p>
+                    Look for a healthy, captive-bred reptile from a trusted
+                    breeder or reptile convention.
+                </p>
+            </div>
+
+            <div class="tip">
+                <h3>3. Find a Reptile Veterinarian</h3>
+                <p>
+                    Locate a veterinarian who has experience treating
+                    reptiles before you need one.
+                </p>
+            </div>
+
+            <div class="tip">
+                <h3>4. Plan for the Long Term</h3>
+                <p>
+                    Some reptiles live for decades. Make sure you are
+                    prepared to care for your pet throughout its life.
+                </p>
+            </div>
+
+            <div class="tip">
+                <h3>5. Monitor Temperature and Humidity</h3>
+                <p>
+                    Use a digital thermometer and hygrometer to keep track
+                    of your reptile's environment.
+                </p>
+            </div>
+
+            <div class="tip">
+                <h3>6. Practice Good Hygiene</h3>
+                <p>
+                    Always wash your hands after handling reptiles or
+                    cleaning their enclosures because reptiles can carry Salmonella.
+                </p>
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- About Me Section -->
+    <section class="about-me">
+
+        <div class="about-image">
+            <img src="images/caleb_snake.png" alt="Caleb holding a snake at a reptile convention">
+        </div>
+
+        <div class="about-content">
+            <h2>About Me</h2>
+
+            <p>
+                Hi! My name is Caleb Sullivan, and I've always enjoyed
+                learning about reptiles and their care.
+            </p>
+
+            <p>
+                I've kept three leopard geckos, an Indonesian blue-tongued
+                skink, and a veiled chameleon. I've also attended reptile
+                conventions around Houston, Texas, where I've learned more
+                about different species and responsible reptile ownership.
+            </p>
+
+            <p>
+                Through First Scales, I hope to help new reptile owners
+                feel more confident and prepared before bringing a reptile
+                into their homes.
+            </p>
+        </div>
+
+    </section>
+
+
+
+</main>
+
+    
 </main>
 
 
-    <footer>
-        <!-- Footer content will go here -->
-    </footer>
+    
+<footer class="site-footer">
+
+    <div class="footer-content">
+        <h2>First Scales</h2>
+
+        <p>
+            Helping new reptile owners get started with confidence.
+        </p>
+
+        <nav class="footer-nav">
+            <a href="index.html">Home</a>
+            <a href="snakes.html">Snakes</a>
+            <a href="lizards.html">Lizards</a>
+            <a href="turtles.html">Turtles/Tortoises</a>
+        </nav>
+
+        <p class="copyright">
+            &copy; 2026 Caleb Sullivan | WDD 130
+        </p>
+
+        <p class="disclaimer">
+            This site is for general information. Talk to a reptile
+            veterinarian about your animal's specific needs.
+        </p>
+    </div>
+
+</footer>
+
 
 </body>
 </html>
-
